@@ -10,7 +10,7 @@ components:
 * USB cable
 * PC
 connections:
-we should give the connections as shown in the following circuit diagram,
+we should give the connections as shown in the following circuit diagram,![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp1/Documentation/circuit%20diagram.JPG)
 
 
 The three LED s represent traffic lights, the positive terminals of LED s are connected to the I/O pins of the arduino through resistors as LEDs can't bear the voltage of arduino, then negative terminals of the LED s are connected to ground.
