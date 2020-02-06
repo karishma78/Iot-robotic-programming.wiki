@@ -25,9 +25,9 @@ https://github.com/karishma78/ICP-2/blob/master/icp%202/documentation/WhatsApp%2
 
 Team members: Github Links
 
-Karishma yallanki https://github.com/karishma78/Iot-robotic-programming
-Rajashekar Vemula https://github.com/vemula1802/IOT-Robotic-Programming
-Keesari Shravyala https://github.com/Shravyala/IOT-Robotic-Programming
-sarath krishna https://github.com/sm3mb/IOT-ICP-1
+* Karishma yallanki https://github.com/karishma78/Iot-robotic-programming
+* Rajashekar Vemula https://github.com/vemula1802/IOT-Robotic-Programming
+* Keesari Shravyala https://github.com/Shravyala/IOT-Robotic-Programming
+* sarath krishna https://github.com/sm3mb/IOT-ICP-1
 
 youtube link:https://youtu.be/siWOrpzQcX4
