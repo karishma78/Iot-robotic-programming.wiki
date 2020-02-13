@@ -32,9 +32,9 @@ with Thingspeak we can check our data through our mobile phone too,for that we h
 
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%203/documentation/WhatsApp%20Image%202020-02-12%20at%209.44.48%20PM.jpeg)
 
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%203/documentation/WhatsApp%20Image%202020-02-12%20at%209.44.48%20PM%20(1).jpeg)
 
-
-
+so, This is how we can monitor every thing of weather in our house and you can take the appropriate maesures if any problem arises.
 
 
 
