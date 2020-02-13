@@ -25,6 +25,7 @@ For this entire system, we should connect buzzer and the buzzer should have diff
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%203/documentation/WhatsApp%20Image%202020-02-12%20at%2010.05.27%20PM.jpeg)
 
 This is how you connect each and every sensor to the arduino check that output in LCD,now lets see how the wifi module sends the data to thingspeak and how thingspeak shows this data.
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%203/documentation/WhatsApp%20Image%202020-02-12%20at%209.39.18%20PM.jpeg)
  
 
 
