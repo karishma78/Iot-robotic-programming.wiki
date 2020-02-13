@@ -25,8 +25,11 @@ For this entire system, we should connect buzzer and the buzzer should have diff
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%203/documentation/WhatsApp%20Image%202020-02-12%20at%2010.05.27%20PM.jpeg)
 
 This is how you connect each and every sensor to the arduino check that output in LCD,now lets see how the wifi module sends the data to thingspeak and how thingspeak shows this data.
+
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%203/documentation/WhatsApp%20Image%202020-02-12%20at%209.39.18%20PM.jpeg)
  
+with Thingspeak we can check our data through our mobile phone too,for that we have to connect thingspeak to thingview, for this we have to give our channel id to the thingview,thats how thingview can display the results that are send to thingspeak,lets see how its done in the following images.
+
 
 
 
