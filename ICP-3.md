@@ -16,6 +16,12 @@ This ICP is about weather station,That is monitoring weather conditions at home 
 First we should code the display of LCD and later on connect each sensor separately and check their results, as UV sensor works under sunlight,we have to check that under sun only,you cam get result with other sensors inside your place too. now after checking the response from all the sensors,the next part is to connect wifi module to each sensor and check the collective response in thingspeak.
 
 after this we have to collect every sensor and check the response in LCD, and should connect this system with wifi module and should check the result in thingspeak, we should give each sensor separate field,so we could check the response of each sensor correctly. you can check the output,connections and thingspeak response of these sensors in following images,
+**conclusion**
+
+For this entire system, we should connect buzzer and the buzzer should have different sounds for each sensor and when the level crosses the buzzer should on.This is how we can monitor weather with this weather station system.
+
+
+
 
 
 
