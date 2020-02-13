@@ -19,6 +19,7 @@ after this we have to collect every sensor and check the response in LCD, and sh
 **conclusion**
 
 For this entire system, we should connect buzzer and the buzzer should have different sounds for each sensor and when the level crosses the buzzer should on.This is how we can monitor weather with this weather station system.
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%203/documentation/WhatsApp%20Image%202020-02-12%20at%2010.05.25%20PM.jpeg)
 
 
 
