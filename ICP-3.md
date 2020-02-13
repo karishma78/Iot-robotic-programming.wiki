@@ -30,6 +30,8 @@ This is how you connect each and every sensor to the arduino check that output i
  
 with Thingspeak we can check our data through our mobile phone too,for that we have to connect thingspeak to thingview, for this we have to give our channel id to the thingview,thats how thingview can display the results that are send to thingspeak,lets see how its done in the following images.
 
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%203/documentation/WhatsApp%20Image%202020-02-12%20at%209.44.48%20PM.jpeg)
+
 
 
 
