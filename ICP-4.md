@@ -1,10 +1,10 @@
 Welcome to ICP 4.
 
-__**Introduction:**__
+## __**Introduction:**__
 
 This project is creating a android app using MIT inventor with a android app using a bluetooth module,then by using this app we can control sensors and led,lets see how this is done.
 
-_**Components required:**_
+## _**Components required:**_
 
 * Arduino
 * Bluetooth module
