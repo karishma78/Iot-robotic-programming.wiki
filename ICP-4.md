@@ -14,20 +14,20 @@ This project is creating a android app using MIT inventor with a android app usi
 * Bread Board
 * Power suplply
 
-_**Implementation:**_
+## _**Implementation:**_
 
 first,we should connect the Bluetooth module to the arduino and write the code for bluetooth function and check its activity,later on connect a led to the arduino.this is the basic hardware setup.
 now, we should create a android app using MIT inventor, in that go to create apps and start the new project, you can set the android app gradually by setting up buttons,text labels and listpickers etc,like this we should first develop the designer part of the app and next we should give the backend connections for the flow of app, for this we should do the connections in the blocks page, the app works according to the blocks page setup, this is how you create a app and later connect this app to bluetooth from the device bluetooth, you can control the device that connected to the bluetooth through this device app.
 
-_**Output Images:**_
+## _**Output Images:**_
 
-_**Limitations:**_
+## _**Limitations:**_
 
 * we got some problem while trying the sensor, as the app doesn't have enough features that could represent different sensors,so that we could not send the alert to app at the required situation,we tried so much and atlast succeeded.
 
 
 
 
-_**Conclusion:**_
+## _**Conclusion:**_
 
 In this ICP,we have learned about how to design a android app using MIT inventor and how to control a particular device using android app and arduino.
