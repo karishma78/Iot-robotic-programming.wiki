@@ -17,6 +17,7 @@ In this lab we are going to use Node red to send the weather of data of required
 * the next thing is to create a account in openweatherapp and create a API key,so this is used to take the weather data from the openweather app.
 * now,you should add email and twitter nodes in node red and give the correct configuration and then you are ready to use the flow,now this flow will give you the result that required.
 * it will send a mail to your mail account and also it will update the weather status in twitter account.
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp5/documentation/WhatsApp%20Image%202020-02-26%20at%203.33.20%20PM%20(1).jpeg)
 
 **Limitations:**
 the node red port will not be opened automatically and you have to open it manually in your browser.
