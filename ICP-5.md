@@ -22,7 +22,6 @@ In this lab we are going to use Node red to send the weather of data of required
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp5/documentation/WhatsApp%20Image%202020-02-26%20at%203.33.20%20PM%20(3).jpeg)
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp5/documentation/WhatsApp%20Image%202020-02-26%20at%203.33.20%20PM.jpeg)
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp5/documentation/WhatsApp%20Image%202020-02-26%20at%203.33.21%20PM%20(1).jpeg)
-![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp5/documentation/WhatsApp%20Image%202020-02-26%20at%203.33.21%20PM%20(1).jpeg)
 
 **Limitations:**
 the node red port will not be opened automatically and you have to open it manually in your browser.
