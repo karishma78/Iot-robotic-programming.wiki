@@ -23,5 +23,6 @@ in this icp we are going to create our own nodes in node red and we will be crea
 * you can see the interface of led connections and nodes formation in the following images.
 
 **input/output images:**
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp6%20%20github/documentation/WhatsApp%20Image%202020-03-05%20at%208.00.20%20PM.jpeg)
 
 
