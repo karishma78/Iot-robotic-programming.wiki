@@ -13,7 +13,7 @@ in this icp we are going to create our own nodes in node red and we will be crea
 * connecting wires
 * arduino IDE
 
-** IMPLEMENTATION:**
+**IMPLEMENTATION:**
 * first we should create a node for that we should create a js file and a html file and a css file.after creating this package we should create the logic in the js file and html and css files to design the node and to integrate all these we should create a package.json file, and when we run this file in node.js in node red directory it creates a node that with logic we given to it.
 * later that we should connect a input node to it should give the input through it,to generate the result we should attach message payload node at the other end of the function node.thats how we get the output.
 * we can create a converter node in the same way too,the logic is only thing that different in different nodes.
