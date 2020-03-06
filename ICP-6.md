@@ -2,4 +2,26 @@
 
 in this icp we are going to create our own nodes in node red and we will be creating lower case and celsius to farenheit converter nodes in node red and we will be installing arduino nodes into node red and will do the traffic light system with that arduino nodes.
 
-**REQUIRED NODES:**
+**REQUIRED COMPONENTS:**
+
+* Arduino
+* node red
+* node.js
+* code editor
+* bread board
+* led s
+* connecting wires
+* arduino IDE
+
+** IMPLEMENTATION:**
+* first we should create a node for that we should create a js file and a html file and a css file.after creating this package we should create the logic in the js file and html and css files to design the node and to integrate all these we should create a package.json file, and when we run this file in node.js in node red directory it creates a node that with logic we given to it.
+* later that we should connect a input node to it should give the input through it,to generate the result we should attach message payload node at the other end of the function node.thats how we get the output.
+* we can create a converter node in the same way too,the logic is only thing that different in different nodes.
+* now, for installing arduino nodes into the node red,go to manage palettes and search for arduino nodes and then install them, now you can use the aduino nodes for different packages.
+* To run a  arduino project or to interface arduino with node red,we should deploy the standard firmata code in arduino ide. it is available in examples and then go to firmata and find standard firmata.open this file in arduino ide and deploy this code into arduino board.
+* now setup the formation for traffic light system as shown in the following images and deploy it and run then you can see the leds blinking on the bread board system.
+* you can see the interface of led connections and nodes formation in the following images.
+
+**input/output images:**
+
+
