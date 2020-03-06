@@ -39,6 +39,15 @@ in this icp we are going to create our own nodes in node red and we will be crea
 
 In this ICP we learned how to create our own nodes and how to integrate arduino nodes into node red and how to do traffic light system using arduino and node red.
 
+Team members: Github Links
+
+* Karishma yallanki https://github.com/karishma78/Iot-robotic-programming
+* Rajashekar Vemula https://github.com/vemula1802/IOT-Robotic-Programming
+* Keesari Shravyala https://github.com/Shravyala/IOT-Robotic-Programming
+* sarath krishna https://github.com/sm3mb/IOT-ICP-1
+
+You tube link:https://youtu.be/C60bit7GVEU
+
 
 
 
