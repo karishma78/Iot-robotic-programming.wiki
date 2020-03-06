@@ -27,6 +27,7 @@ in this icp we are going to create our own nodes in node red and we will be crea
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp6%20%20github/documentation/WhatsApp%20Image%202020-03-05%20at%208.00.21%20PM%20(1).jpeg)
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp6%20%20github/documentation/WhatsApp%20Image%202020-03-05%20at%208.00.21%20PM%20(2).jpeg)
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp6%20%20github/documentation/WhatsApp%20Image%202020-03-05%20at%208.00.21%20PM%20(3).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp6%20%20github/documentation/WhatsApp%20Image%202020-03-05%20at%208.00.21%20PM.jpeg)
 
 
 
