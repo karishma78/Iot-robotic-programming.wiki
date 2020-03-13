@@ -23,6 +23,16 @@ Now, draw the flow to control it and deploy it,now you can see how this flow wor
 Same as connect the temperature sensor and humidity sensor to the raspberry pi and give those pin configurations to the nodes in node red.now draw the flow as shown in the following image and deploy it, you can see the temperature and humidity output graph in node res dashboard.
 
 **OUTPUT AND INPUT IMAGES:**
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%207/documentation/WhatsApp%20Image%202020-03-12%20at%2010.15.01%20PM%20(1).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%207/documentation/WhatsApp%20Image%202020-03-12%20at%2010.15.01%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%207/documentation/WhatsApp%20Image%202020-03-12%20at%2010.18.19%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%207/documentation/WhatsApp%20Image%202020-03-12%20at%2010.22.09%20PM%20(1).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%207/documentation/WhatsApp%20Image%202020-03-12%20at%2010.22.09%20PM%20(2).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%207/documentation/WhatsApp%20Image%202020-03-12%20at%2010.22.09%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%207/documentation/WhatsApp%20Image%202020-03-12%20at%2010.22.10%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%207/documentation/WhatsApp%20Image%202020-03-12%20at%209.49.25%20PM%20(1).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%207/documentation/WhatsApp%20Image%202020-03-12%20at%209.49.25%20PM%20(2).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%207/documentation/WhatsApp%20Image%202020-03-12%20at%209.49.25%20PM.jpeg)
 
 **LIMITATIONS:**
 
@@ -39,3 +49,5 @@ Team members: Github Links
 * Rajashekar Vemula https://github.com/vemula1802/IOT-Robotic-Programming
 * Keesari Shravyala https://github.com/Shravyala/IOT-Robotic-Programming
 * sarath krishna https://github.com/sm3mb/IOT-ICP-1
+
+youtube link:https://youtu.be/BZG4nj-RhfQ
