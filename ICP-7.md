@@ -31,8 +31,14 @@ Same as connect the temperature sensor and humidity sensor to the raspberry pi a
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%207/documentation/WhatsApp%20Image%202020-03-12%20at%2010.22.09%20PM.jpeg)
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%207/documentation/WhatsApp%20Image%202020-03-12%20at%2010.22.10%20PM.jpeg)
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%207/documentation/WhatsApp%20Image%202020-03-12%20at%209.49.25%20PM%20(1).jpeg)
+
+                                                Temperature and Humidity Flow
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%207/documentation/WhatsApp%20Image%202020-03-12%20at%209.49.25%20PM%20(2).jpeg)
+
+                                                  Temperature Flow
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%207/documentation/WhatsApp%20Image%202020-03-12%20at%209.49.25%20PM.jpeg)
+                                                     
+                                                    LED flow
 
 **LIMITATIONS:**
 
