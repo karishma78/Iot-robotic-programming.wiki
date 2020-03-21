@@ -33,7 +33,23 @@ we will show all the output of visulaizing the data in the following output imag
 we also MIT app to design a android app and control all the sensors and also to notify user about the senosr reading in home through mobile app.
 
 **INPUT/OUTPUT IMAGES:**
-
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/Screenshot%20(73).png)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/Screenshot%20(73).png)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/Screenshot%20(74).png)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/Screenshot%20(75).png)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/Screenshot%20(76).png)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/Screenshot%20(78).png)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/WhatsApp%20Image%202020-02-12%20at%2010.05.25%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/WhatsApp%20Image%202020-02-12%20at%2010.05.27%20PM%20(1).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/WhatsApp%20Image%202020-02-12%20at%2010.05.27%20PM%20(2).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/WhatsApp%20Image%202020-02-12%20at%2010.05.27%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/WhatsApp%20Image%202020-02-12%20at%2010.05.27%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/WhatsApp%20Image%202020-02-12%20at%2010.05.28%20PM%20(1).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/WhatsApp%20Image%202020-02-12%20at%2010.05.28%20PM%20(2).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/WhatsApp%20Image%202020-02-12%20at%2010.05.28%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/WhatsApp%20Image%202020-02-12%20at%2010.05.29%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/WhatsApp%20Image%202020-02-12%20at%209.39.18%20PM%20(1).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/WhatsApp%20Image%202020-02-12%20at%209.39.18%20PM.jpeg)
 **LIMITATIONS:**
 
 we cannot give adafruit live data as we cannot run the python script continuously,to upload more data we should run python continuously or we should create data manually.
