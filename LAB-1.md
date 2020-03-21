@@ -50,6 +50,7 @@ we also MIT app to design a android app and control all the sensors and also to 
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/WhatsApp%20Image%202020-02-12%20at%2010.05.29%20PM.jpeg)
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/WhatsApp%20Image%202020-02-12%20at%209.39.18%20PM%20(1).jpeg)
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/lab%201/documentation/WhatsApp%20Image%202020-02-12%20at%209.39.18%20PM.jpeg)
+
 **LIMITATIONS:**
 
 we cannot give adafruit live data as we cannot run the python script continuously,to upload more data we should run python continuously or we should create data manually.
@@ -58,6 +59,15 @@ we cannot give adafruit live data as we cannot run the python script continuousl
 
 With this assignment we learned how to use adafruit dashboard to visulize data and how to design and implement weather station in home using iot applications and cloud platforms and how to control this home weather station with android app.
 
+Team members: Github Links
+
+* Karishma yallanki https://github.com/karishma78/Iot-robotic-programming
+* Rajashekar Vemula https://github.com/vemula1802/IOT-Robotic-Programming
+* Keesari Shravyala https://github.com/Shravyala/IOT-Robotic-Programming
+* sarath krishna https://github.com/sm3mb/IOT-ICP-1
+ 
+
+youtube link:https://youtu.be/it354cKOT9Q
 
 
 
