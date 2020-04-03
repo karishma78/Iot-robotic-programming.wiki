@@ -12,7 +12,6 @@ PACKAGES NEEDED:
  
 IDE : Pycharm
 
-Youtube Link : https://youtu.be/07Ndmi9WHhk
 
 IMPLEMENTATION:
 
@@ -62,10 +61,12 @@ In this module we learned how to make use of the pre-trained models like Yolo by
 
 Team members: Github Links
 
-Karishma yallanki https://github.com/karishma78/Iot-robotic-programming
+sarath
 
 Rajashekar Vemula https://github.com/vemula1802/IOT-Robotic-Programming
 
 Keesari Shravyala https://github.com/Shravyala/IOT-Robotic-Programming
 
 sarath krishna https://github.com/sm3mb/IOT
+
+Youtube Link : https://youtu.be/07Ndmi9WHhk
