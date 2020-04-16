@@ -94,5 +94,5 @@ Install Motors
 The four motors are fastened to the base plate using the blocks you just installed. Pass some screws through the base plate into the threaded holes in the aluminum blocks and tighten them. You’ll want to make sure that the motors are aligned flush with the edge of the base plate before you fasten them permanently.
 
 Keep the base plate handy as it’s used in the next step.
-
+![](https://i2.wp.com/dronebotworkshop.com/wp-content/uploads/2018/11/01-install_motors.jpg?w=768&ssl=1)
 
