@@ -1,5 +1,9 @@
 This tutorial is about Eleego car robot,which works with eleego UNO and other sensors, so in this tutorial we will discuss about setting up eleego robot.
 
+
+youtube link: https://www.youtube.com/watch?v=54xDG7WOPrc
+
+
 **INTRODUCTION:**
 
 The Elegoo Smart Robot Car boasts a pretty impressive set of features:
