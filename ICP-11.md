@@ -201,4 +201,15 @@ Press the tires onto the motor shafts and then secure them with the long M2x25 s
 
 The robot car is now assembled!
 
+**DUMPING BASIC CODESZ TO TEST ROBOT:**
+
+after dumping the arduino code into the robot we can see it moving depending on the code,you can see how the robot works for the code we dumped in the video that attached below.
+
+**CONCLUSION:**
+
+The Elegoo Smart Robot Car is a well designed and high-quality kit. The parts all fit together perfectly and the instruction manuals are excellent. I think anyone would find this very easy to assemble.
+
+
+
+
 
