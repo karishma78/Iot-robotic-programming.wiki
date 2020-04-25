@@ -15,8 +15,14 @@ In the last ICP we have learned how to build a eleego robot and we learned how t
 * In the above images you can see how the ultasonic sensor moves in different directions to avoid and detect the obstacles and also how the robot is tracing the line to move forward in the line direction.
 * we should write the code for the ultrasonic sensor along with the eleego robot working and we will be writing code like when it spots a obstacle near it or within particular range,it has to take the sides in which there will be no other obstacles,this is how it avoids obstacles and continue to travel in the directions we have given it.
 * coming to the line sensor we will be associating the robot with a line sensor which have this ability of sensing a line that made with certain bands or any material,when we attach this sensor to the robot,the robot will trace out the line and it travels in the path of the line by tracing it.this is how the line sensor is used for.
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%2012/documentation%202/WhatsApp%20Image%202020-04-25%20at%205.02.15%20PM%20(1).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%2012/documentation%202/WhatsApp%20Image%202020-04-25%20at%205.02.15%20PM%20(2).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%2012/documentation%202/WhatsApp%20Image%202020-04-25%20at%205.02.15%20PM%20(3).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%2012/documentation%202/WhatsApp%20Image%202020-04-25%20at%205.02.15%20PM%20(4).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp%2012/documentation%202/WhatsApp%20Image%202020-04-25%20at%205.02.15%20PM.jpeg)
 
 ## **APPLICATIONS:**
+
 * actually we use these two sensors along with robots in so many applications,we will use ultrasonic sensor in many advanced robotic applications in order to make the robots avoid the obstacles.
 * and coming to line sensor it is usually used in applications like toy train robot and robots used in the cleaning process and etc,.
 
