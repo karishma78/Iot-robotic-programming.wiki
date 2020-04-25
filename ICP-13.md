@@ -20,7 +20,7 @@ setup your raspberry pi and download the noobs software into it, download the ar
 now you can see that robots moves according to your code but the entire code is saved onto the raspberry pi.
 this is how we connect raspberry pi and eleego robot.
 
-## ** CONCLUSION:**
+## CONCLUSION:
 
 We have learnt how to create a mit app for eleego robot and how to control it with a android app and also we learned how to connect raspberry pi and robot car.
 
