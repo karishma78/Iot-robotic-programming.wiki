@@ -1,14 +1,14 @@
-**# INTRODUCTION:**
+## **INTRODUCTION:**
 
 In this ICP we are going to create a MIT app which has the control to connect the robot with a app and also we are going to connect raspberry pi with the robot that is here the raspberry pi takes the full control of controlling the robot.
 
-# **COMPONENTS NEEDED:**
+ ## **COMPONENTS NEEDED:**
 
 * Eleego Robot
 * Raspberry pi
 * MIT app inventor software
 
-# **IMPLEMETATION:**
+##  **IMPLEMETATION:**
 
 * First we have that full setup eleego robot with us now, we have seen how that works with ultrasonic sensor and line sensor and in this icp we are gonna create an android app  using MIT app inventor and we are going to control our robot with the help of this app.
 * first create a MIT app inventor account and start off a project in it and then first we have to add a list picker as we are going to connect the robot to app with bluetooth module so,we need a list picker in order to connect the robot with the bluetooth module,here list picker helps us to select a bluetooth id from the number of bluetooths that available.
@@ -20,7 +20,7 @@ setup your raspberry pi and download the noobs software into it, download the ar
 now you can see that robots moves according to your code but the entire code is saved onto the raspberry pi.
 this is how we connect raspberry pi and eleego robot.
 
-**# CONCLUSION:**
+## ** CONCLUSION:**
 
 We have learnt how to create a mit app for eleego robot and how to control it with a android app and also we learned how to connect raspberry pi and robot car.
 
