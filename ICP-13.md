@@ -20,8 +20,20 @@ setup your raspberry pi and download the noobs software into it, download the ar
 now you can see that robots moves according to your code but the entire code is saved onto the raspberry pi.
 this is how we connect raspberry pi and eleego robot.
 
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.21%20PM%20(1).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.21%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.22%20PM%20(1).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.22%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.23%20PM%20(1).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.23%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.24%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.25%20PM%20(1).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.25%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.25%20PM%20(1).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.25%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.26%20PM%20(1).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.26%20PM.jpeg)
 ## CONCLUSION:
-
 We have learnt how to create a mit app for eleego robot and how to control it with a android app and also we learned how to connect raspberry pi and robot car.
 
 Team members: Github Links
