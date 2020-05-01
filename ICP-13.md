@@ -19,7 +19,10 @@ In this ICP we are going to create a MIT app which has the control to connect th
 setup your raspberry pi and download the noobs software into it, download the arduino ide into it and extract it and open the ide,you can write whatever code you would like to for a robot and dump it into the eleego unio.be sure connect the right port and board while working on arduino ide.
 now you can see that robots moves according to your code but the entire code is saved onto the raspberry pi.
 this is how we connect raspberry pi and eleego robot.
-
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/Screenshot%20(100).png)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/Screenshot%20(101).png)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/Screenshot%20(98).png)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/Screenshot%20(99).png)
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.21%20PM%20(1).jpeg)
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.21%20PM.jpeg)
 ![](https://github.com/karishma78/Iot-robotic-programming/blob/master/icp13/documentation/WhatsApp%20Image%202020-04-30%20at%208.41.22%20PM%20(1).jpeg)
