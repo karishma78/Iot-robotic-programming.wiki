@@ -13,6 +13,15 @@ generally here interfacing is done using some cables to connect both the boards 
 first we are gonna connect some sensor to arduino and wrote a code for that and we have checked the result of this sensor in the serial monitor,now we have to display this data into the programming shell of any idle in raspberry pi,for that first we have to enable I2C interfacing in raspberry pi,later we have written a python code to read the serial monitor.
 after this the raspberry pi will read the whole data from arduino serial monitor,thats how the interfacing is done.
 
+
 ## **CONCLUSION:**
 this is how we have done the interfacing between arduino and raspberry pi but we can do this by giving arduino output as  raspberry pi output and display it using various codes.
 
+Team members: Github Links
+
+* Karishma yallanki https://github.com/karishma78/Iot-robotic-programming
+* Rajashekar Vemula https://github.com/vemula1802/IOT-Robotic-Programming
+* Keesari Shravyala https://github.com/Shravyala/IOT-Robotic-Programming
+* sarath krishna https://github.com/sm3mb/IOT-ICP-1
+
+Youtube Link:https://youtu.be/DBkxvTXFn6E
