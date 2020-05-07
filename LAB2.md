@@ -17,7 +17,16 @@ In this lab we are going to create a project in which we are going to send a sen
 * we have also connected this system to eleego robot,when the distance measured is above 300 the robot moves forward and when the distance measured is below 50 the alert system goes off and the robot moves backward,so that the collision can be avoided.
 * so,that is how we implemented this system.
 * you can find the images related to implementation and results can be seen below.
-
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/LAB2/documentation/WhatsApp%20Image%202020-05-06%20at%207.03.59%20PM%20(1).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/LAB2/documentation/WhatsApp%20Image%202020-05-06%20at%207.03.59%20PM%20(2).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/LAB2/documentation/WhatsApp%20Image%202020-05-06%20at%207.03.59%20PM%20(3).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/LAB2/documentation/WhatsApp%20Image%202020-05-06%20at%207.03.59%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/LAB2/documentation/WhatsApp%20Image%202020-05-06%20at%207.47.55%20PM%20(1).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/LAB2/documentation/WhatsApp%20Image%202020-05-06%20at%207.47.55%20PM%20(2).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/LAB2/documentation/WhatsApp%20Image%202020-05-06%20at%207.47.55%20PM%20(3).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/LAB2/documentation/WhatsApp%20Image%202020-05-06%20at%207.47.55%20PM%20(4).jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/LAB2/documentation/WhatsApp%20Image%202020-05-06%20at%207.47.55%20PM.jpeg)
+![](https://github.com/karishma78/Iot-robotic-programming/blob/master/LAB2/documentation/WhatsApp%20Image%202020-05-06%20at%207.47.56%20PM.jpeg)
 
 ## **LIMITATIONS:**
 * the limitation that we have faced while doing this,we were planned to connect the arduino to MIT app with the help of wifi module.but we could not do it until the last moment so we carried our project with the help of bluetooth module.
