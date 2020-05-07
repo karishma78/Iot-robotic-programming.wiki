@@ -28,5 +28,12 @@ In this ICP object detection is done using Raspberry Pi and Pi Camera.
 
 In this ICP object detection is done using Raspberry Pi.
 
+Team members: Github Links
+
+* Karishma yallanki https://github.com/karishma78/Iot-robotic-programming
+* Rajashekar Vemula https://github.com/vemula1802/IOT-Robotic-Programming
+* Keesari Shravyala https://github.com/Shravyala/IOT-Robotic-Programming
+* sarath krishna https://github.com/sm3mb/IOT-ICP-1
+
 
 # Youtube Link: https://www.youtube.com/watch?v=ZQiyNL2y-N4&feature=youtu.be
