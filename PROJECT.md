@@ -1,0 +1,39 @@
+                                    # **VOICE CONTROLLED SMART ROBOT CAR WITH MIT APP**
+
+### **INTRODUCTION:**
+
+In this project we are going to connect some sensors to elegoo smart robot and we are going to display the values of these sensors in the MIT App we are creating and we are going to control robot with some button controls and also using voice.
+
+### **COMPONENTS REQUIRED:**
+
+* Arduino UNO
+* Elegoo smart robot car
+* DHT sensor
+* LIGHT sensor(you can use any sensors you want)
+* connecting wires
+* bluetooth module
+* bread board
+* leds
+* buzzer
+
+### **SOFTWARE REQUIRED:**
+
+* MIT app inventor
+* Arduino UNO IDE
+
+### **IMPLEMENTATION:**
+
+* The first thing is to we need to assemble the elgoo robot completely.later on connect the sensors whatever you need to work on,we have connected DHT senosr and Light sensor in this project.
+* connect the sensors to the empty pins of the robot and check the connections perfectly.later write the code to work the sensors,later we have designed a mit app inventor,to display these values in mit app and we have created button controls to run the robot.
+* the main feature is we have included voice controlling system in our project that is, we made use of speech recognizer in mit app and we have controlled the robot using voice.
+* whenever we speak to the speech recognizer it sends those commands to bluetooth will send those commands to code,then code returns the appropriate actions regarding that command to bluetooth and bluetooth activates that system based on the commands.
+* the next thing is we developed code according to these voice commands in the form of buttons so when we press particular button,the robot accepts that command and moves.
+* at lats we have included alert system in our system,that is when the values of sensor reach or cross certain values then the alert system goes off here we included buzzer and leds glowing to observe the alerts.
+* that is how we did the project and implemented it.
+
+### **RESULTS:**
+
+the following are the results of our project,
+
+### **CONCLUSION:**
+In this project we 
