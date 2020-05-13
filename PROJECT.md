@@ -38,4 +38,4 @@ In this project we are going to connect some sensors to elegoo smart robot and w
 the following are the results of our project,
 
 ### **CONCLUSION:**
-In this project we 
+In this project we have learned how to utilize an elegoo robot 
