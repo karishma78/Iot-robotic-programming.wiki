@@ -38,4 +38,16 @@ In this project we are going to connect some sensors to elegoo smart robot and w
 the following are the results of our project,
 
 ### **CONCLUSION:**
-In this project we have learned how to utilize an elegoo robot 
+In this project we have learned how to utilize an elegoo robot to record the sensor values of some sensors and it is used mainly because it can travel to many places just by controlling it,so we have created an MIT app to to control the elegoo robot using some buttons and also using voice recorder so our robot will move over some voice commands also with buttons.
+our project system is also have alert system that is when some values of the sensor goes above the limit value the buzzer and led goes off.that's how we implemented the project.
+
+### **REFERENCES:**
+https://www.elegoo.com/whats-new-with-elegoo-smart-robot-car-kit-v3-0/
+https://www.viralsciencecreativity.com/post/arduino-voice-controlled-robot
+https://drive.google.com/drive/folders/0BwsV1jJYW9dndjZKaTBwakJuOFk
+http://mitappsinventor.blogspot.com/2015/01/how-to-make-android-remote-control-app.html
+https://github.com/mkconer/bluetoothrobot/
+https://community.appinventor.mit.edu/t/question-about-bluetooth-client-and-using-apps-to-control-arduino-based-robots/4226/2
+https://create.arduino.cc/projecthub/Uwita/control-your-robot-with-your-phone-joysticks-app-a4ab50
+
+
